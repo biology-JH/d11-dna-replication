@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f3d33">
+  <meta name="description" content="Part 2 of the D1.1 DNA replication study site: PCR, gel electrophoresis, DNA profiling applications, the HL replication enzymes, and DNA proofreading. Follows Study Guide pp. 47–50.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Part 2 · Applications &amp; mechanisms | D1.1 DNA Replication">
+  <meta property="og:description" content="PCR, gel electrophoresis and DNA profiling—then the HL enzyme team and proofreading. Concise notes with large original diagrams.">
+  <meta property="og:image" content="assets/og-d11.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Part 2 · Applications &amp; mechanisms | D1.1 DNA Replication</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/favicon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/styles.css">
+  <script src="src/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" aria-hidden="true"><span data-reading-progress></span></div>
+
+  <header class="site-header">
+    <div class="header-inner container">
+      <a class="brand" href="index.html" aria-label="Helix Notes home">
+        <img src="assets/helix-mark.png" alt="">
+        <span><strong>Helix Notes</strong><small>D1.1 · DNA replication</small></span>
+      </a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-controls="site-nav" aria-expanded="false">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="index.html">Overview</a>
+        <a href="part-1.html">Part 1 · Mechanism</a>
+        <a href="part-2.html" aria-current="page">Part 2 · Applications</a>
+        <a href="index.html#syllabus">Syllabus map</a>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark theme">
+        <span class="theme-icon" aria-hidden="true">◐</span><span class="theme-label">Theme</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="part-title">
+      <div class="container page-hero__grid">
+        <div>
+          <span class="eyebrow light">Part 2 · Applications &amp; mechanisms</span>
+          <h1 id="part-title">Copy a target.<br>Compare the pattern.</h1>
+          <p>PCR amplifies a chosen DNA sequence. Gel electrophoresis sorts the products by size. Together they turn a tiny sample into a DNA profile—and the HL enzymes explain the details.</p>
+          <div class="badge-row">
+            <span class="badge badge--leaf">SL + HL · D1.1.4–D1.1.5</span>
+            <span class="badge badge--hl">HL only · D1.1.8–D1.1.9</span>
+          </div>
+        </div>
+        <figure class="page-hero__figure page-hero__figure--photo">
+          <img src="assets/p2-cover.png" width="1023" height="332" alt="Laboratory scene with a scientist working at a PCR machine and gel electrophoresis equipment." fetchpriority="high">
+          <figcaption>From a tiny DNA sample to a readable profile. Source: supplied D1.1 slide deck.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="container page-grid">
+      <aside class="sidebar" aria-label="Part 2 study checklist">
+        <div class="sidebar-inner">
+          <div class="rail-card">
+            <span class="eyebrow">Part 2 checklist</span>
+            <h2>4 points to own</h2>
+            <p>Tick each point when you can explain it without looking.</p>
+            <div class="rail-progress" role="progressbar" aria-label="Part 2 progress" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0"><span data-progress-fill></span></div>
+            <div class="rail-label" data-progress-label>0 of 4 points checked</div>
+            <ul class="rail-list">
+              <li class="rail-item"><input id="rail-d114" type="checkbox" data-point="D1.1.4"><label for="rail-d114"><strong>D1.1.4</strong><span>PCR &amp; gel electrophoresis</span></label></li>
+              <li class="rail-item"><input id="rail-d115" type="checkbox" data-point="D1.1.5"><label for="rail-d115"><strong>D1.1.5</strong><span>DNA profiling applications</span></label></li>
+              <li class="rail-item"><input id="rail-d118" type="checkbox" data-point="D1.1.8"><label for="rail-d118"><strong>D1.1.8 · HL</strong><span>Replication enzymes</span></label></li>
+              <li class="rail-item"><input id="rail-d119" type="checkbox" data-point="D1.1.9"><label for="rail-d119"><strong>D1.1.9 · HL</strong><span>DNA proofreading</span></label></li>
+            </ul>
+            <nav class="rail-jump" aria-label="Jump to a Part 2 section">
+              <a href="#d114">PCR &amp; gels <span>↓</span></a>
+              <a href="#d115">Applications <span>↓</span></a>
+              <a href="#d118">Enzymes <span>↓</span></a>
+              <a href="#d119">Proofreading <span>↓</span></a>
+              <a href="#study-guide">Study guide <span>↓</span></a>
+              <a href="#check">Quick check <span>↓</span></a>
+            </nav>
+            <div class="rail-note"><strong>Study guide link:</strong> pp. 47–50 cover PCR and DNA profiles, the direction of replication, leading/lagging strands, the replication enzymes and proofreading. The summary at the end maps each section.</div>
+          </div>
+        </div>
+      </aside>
+
+      <div class="content-column">
+        <div class="big-idea">
+          <div class="big-idea__mark">02</div>
+          <div>
+            <h2>The big idea</h2>
+            <p>PCR copies a chosen region in vitro; gel electrophoresis separates the fragments by size. The same principles explain forensic and paternity profiles.</p>
+          </div>
+        </div>
+
+        <section class="module" id="d114" aria-labelledby="d114-title">
+          <div class="module-head">
+            <div class="module-code">2.4</div>
+            <div class="module-title">
+              <span class="eyebrow">D1.1.4 · SL + HL</span>
+              <h2 id="d114-title">PCR &amp; gel electrophoresis</h2>
+              <span class="badge badge--sl">SL + HL</span>
+            </div>
+          </div>
+          <div class="reading">
+            <p><strong>PCR (polymerase chain reaction)</strong> makes many copies of a chosen DNA region outside a living cell. It is useful when a sample is too small to analyse directly—for example, a trace of DNA from a crime scene.</p>
+            <p>The reaction mixture contains the template DNA, two <strong>primers</strong>, free DNA nucleotides, <strong>Taq polymerase</strong> and buffer. A thermocycler repeatedly changes the temperature.</p>
+          </div>
+
+          <h3 class="subhead">The three temperature steps</h3>
+          <div class="step-grid">
+            <article class="step-card">
+              <span class="step-num">1</span>
+              <h3>Denature</h3>
+              <p>Heat breaks the hydrogen bonds between the strands, so the double helix separates into two single strands.</p>
+              <span class="temp">~95 °C</span>
+            </article>
+            <article class="step-card">
+              <span class="step-num">2</span>
+              <h3>Anneal</h3>
+              <p>Cooling lets the primers bind by complementary base pairing to sequences that flank the target.</p>
+              <span class="temp">~53–55 °C</span>
+            </article>
+            <article class="step-card">
+              <span class="step-num">3</span>
+              <h3>Extend</h3>
+              <p>Taq polymerase adds nucleotides from each primer, synthesising new DNA 5′ → 3′ across the target.</p>
+              <span class="temp">~72 °C</span>
+            </article>
+          </div>
+
+          <div class="reading">
+            <p>The two primers are complementary to the sequences on opposite sides of the target. They define what gets amplified: only the region between the primer-binding sites is copied repeatedly.</p>
+            <p><strong>Taq polymerase</strong> comes from the thermophilic bacterium <em>Thermus aquaticus</em>. It remains active at the high denaturation temperature, so fresh enzyme does not need to be added after every cycle. That heat stability is what makes automated PCR practical.</p>
+            <p>Each cycle doubles the number of target molecules, so after <em>n</em> cycles the amount is approximately <strong>2<sup>n</sup></strong> times the starting amount. Thirty cycles can produce about a billion copies; 30–40 cycles take only a few hours.</p>
+          </div>
+
+          <figure class="figure">
+            <img src="assets/p2-pcr.png" width="720" height="540" alt="PCR cycle diagram showing denaturation at about 95 degrees Celsius, primer annealing at about 50 to 65 degrees Celsius, and extension with Taq polymerase at about 72 degrees Celsius." loading="lazy">
+            <figcaption><strong>The PCR cycle.</strong> Denature, anneal, extend—then repeat. The target region doubles each cycle. Source: supplied D1.1 slide deck.</figcaption>
+          </figure>
+          <figure class="figure figure--wide">
+            <img src="assets/p2-primers.png" width="700" height="530" alt="Diagram showing two primers binding to opposite strands on either side of a target DNA region, defining the sequence that PCR will amplify." loading="lazy">
+            <figcaption><strong>Primers define the target.</strong> One primer binds each strand, flanking the region to be amplified. Source: supplied D1.1 slide deck.</figcaption>
+          </figure>
+
+          <div class="callout callout--tip">
+            <h3>Why Taq?</h3>
+            <p>Taq is heat-stable. It survives the ~95 °C denaturation step, so the same enzyme can be used through repeated cycles. Human DNA polymerase would denature at that temperature.</p>
+          </div>
+
+          <h3 class="subhead">Gel electrophoresis: sorting by size</h3>
+          <div class="reading">
+            <p>DNA has a net negative charge because of its <strong>phosphate groups</strong>. When placed in an electric field, it moves towards the <strong>positive electrode (the anode)</strong>. The wells are therefore at the negative cathode end.</p>
+            <p>The gel is a mesh of agarose polymers. <strong>Smaller DNA fragments</strong> pass through the mesh more easily and travel <strong>farther</strong>; larger fragments are slowed and stay closer to the wells. A DNA ladder with known sizes is run alongside the samples so band sizes can be estimated.</p>
+            <p>After electrophoresis, a stain or fluorescent dye makes the DNA visible as bands. Fragments of the same length form a band at the same position.</p>
+          </div>
+          <figure class="figure figure--wide">
+            <img src="assets/p2-gel-apparatus.png" width="1444" height="480" alt="Gel electrophoresis tank with wells at the negative cathode and DNA fragments migrating towards the positive anode; larger fragments stay nearer the wells and smaller fragments travel farther." loading="lazy">
+            <figcaption><strong>Reading the apparatus.</strong> Load DNA into the wells at the negative end; the fragments migrate towards the positive anode. Source: supplied D1.1 slide deck.</figcaption>
+          </figure>
+          <figure class="figure figure--wide">
+            <img src="assets/p2-gel-bands.png" width="1504" height="440" alt="Gel electrophoresis result with DNA ladder and sample lanes, showing bands separated by fragment size." loading="lazy">
+            <figcaption><strong>Reading the bands.</strong> Compare each lane with the ladder. Smaller fragments have moved farther from the wells. Source: supplied D1.1 slide deck.</figcaption>
+          </figure>
+        </section>
+
+        <section class="module" id="d115" aria-labelledby="d115-title">
+          <div class="module-head">
+            <div class="module-code">2.5</div>
+            <div class="module-title">
+              <span class="eyebrow">D1.1.5 · SL + HL</span>
+              <h2 id="d115-title">Applications: DNA profiling</h2>
+              <span class="badge badge--sl">SL + HL</span>
+            </div>
+          </div>
+          <div class="reading">
+            <p>PCR and gel electrophoresis are used together to generate a <strong>DNA profile</strong> (genetic fingerprint). PCR amplifies selected <strong>short tandem repeats (STRs)</strong>—short sequences repeated different numbers of times in different individuals—and electrophoresis separates the amplified fragments into a band pattern.</p>
+            <p><strong>Forensic investigations</strong> compare DNA from a crime scene or victim with DNA from a suspect. Only a tiny sample is needed—a hair root, a blood trace or a body fluid can be enough. The bands must match across the loci tested.</p>
+            <p><strong>Paternity tests</strong> use the same idea. A child inherits half of their DNA from each parent. Every band in the child’s profile must match either the biological mother or the biological father. If a child’s band is absent from the mother’s profile, it must be present in the father’s profile.</p>
+          </div>
+          <div class="figure-grid">
+            <figure class="figure">
+              <img src="assets/p2-str.png" width="744" height="324" alt="Diagram of a short tandem repeat locus with the sequence GATA repeated different numbers of times on two DNA strands." loading="lazy">
+              <figcaption><strong>STR loci.</strong> The number of repeats varies between individuals, producing fragments of different lengths. Source: supplied D1.1 slide deck.</figcaption>
+            </figure>
+            <figure class="figure">
+              <img src="assets/p2-profile.png" width="744" height="324" alt="Diagram of DNA profile bands from a crime scene and several reference samples." loading="lazy">
+              <figcaption><strong>A DNA profile.</strong> PCR amplifies several STR loci; electrophoresis separates the products into a band pattern. Source: supplied D1.1 slide deck.</figcaption>
+            </figure>
+          </div>
+          <figure class="figure figure--narrow">
+            <img src="assets/p2-paternity.png" width="608" height="608" alt="Paternity test gel showing a mother, child, alleged father and reference samples, with the child's bands matched to the parents." loading="lazy">
+            <figcaption><strong>Paternity logic.</strong> The child’s bands must be accounted for by the mother or the biological father. Source: supplied D1.1 slide deck.</figcaption>
+          </figure>
+          <div class="callout callout--guide">
+            <h3>Reliability: more independent markers, stronger evidence</h3>
+            <p>A match at one or two STR loci is not enough. Increasing the number of independent loci reduces the probability that two unrelated people share the same profile by chance. The study guide notes that the USA uses 13 STR markers and the UK uses 17; many modern panels compare 16–24 loci. The exact panel varies by jurisdiction.</p>
+          </div>
+          <figure class="figure figure--narrow">
+            <img src="assets/p2-reliability.jpg" width="576" height="576" alt="Chart of STR fragment peaks with fragment size in base pairs and migration time, used to compare several STR loci." loading="lazy">
+            <figcaption><strong>More independent markers, stronger evidence.</strong> Comparing several STR loci reduces the chance that two unrelated profiles match by coincidence. Source: supplied D1.1 slide deck.</figcaption>
+          </figure>
+          <div class="callout callout--tip">
+            <h3>Other applications</h3>
+            <p>PCR can detect small amounts of pathogen DNA or RNA in medical samples. It also supports biodiversity research and the analysis of environmental DNA. Gel electrophoresis is used whenever DNA fragments need to be separated and compared.</p>
+          </div>
+        </section>
+
+        <section class="module" id="d118" aria-labelledby="d118-title">
+          <div class="module-head">
+            <div class="module-code">2.8</div>
+            <div class="module-title">
+              <span class="eyebrow">D1.1.8 · HL only</span>
+              <h2 id="d118-title">The replication enzyme team</h2>
+              <span class="badge badge--hl">HL only</span>
+            </div>
+          </div>
+          <div class="reading">
+            <p>This point is limited to the <strong>prokaryotic</strong> replication system. On the lagging strand, four enzymes work in sequence to turn an RNA primer into a continuous DNA strand.</p>
+          </div>
+          <div class="enzyme-grid">
+            <article class="enzyme-card">
+              <img src="assets/p2-enzyme-1.png" width="352" height="360" alt="DNA primase synthesising a short RNA primer on the lagging strand." loading="lazy">
+              <div><span class="badge badge--sl">Step 1</span><h3>DNA primase</h3><p>Makes a short RNA primer with a free 3′ end, giving DNA polymerase a starting point.</p></div>
+            </article>
+            <article class="enzyme-card">
+              <img src="assets/p2-enzyme-2.png" width="352" height="360" alt="DNA polymerase III extending an Okazaki fragment from an RNA primer." loading="lazy">
+              <div><span class="badge badge--sl">Step 2</span><h3>DNA polymerase III</h3><p>Extends the fragment 5′ → 3′ by adding DNA nucleotides. It is the main replicative enzyme and also proofreads.</p></div>
+            </article>
+            <article class="enzyme-card">
+              <img src="assets/p2-enzyme-3.png" width="352" height="360" alt="DNA polymerase I removing an RNA primer and replacing it with DNA." loading="lazy">
+              <div><span class="badge badge--sl">Step 3</span><h3>DNA polymerase I</h3><p>Removes the RNA primer and replaces it with DNA, leaving a nick in the sugar–phosphate backbone.</p></div>
+            </article>
+            <article class="enzyme-card">
+              <img src="assets/p2-enzyme-4.png" width="352" height="360" alt="DNA ligase sealing the nick between adjacent DNA fragments." loading="lazy">
+              <div><span class="badge badge--sl">Step 4</span><h3>DNA ligase</h3><p>Seals the nick by forming a phosphodiester bond, joining the fragments into one continuous strand.</p></div>
+            </article>
+          </div>
+          <div class="table-wrap">
+            <table class="compare">
+              <thead><tr><th>Enzyme</th><th>Function in prokaryotic replication</th></tr></thead>
+              <tbody>
+                <tr><td>DNA primase</td><td>Synthesises a short RNA primer with a free 3′ OH.</td></tr>
+                <tr><td>DNA polymerase III</td><td>Adds DNA nucleotides 5′ → 3′ to extend the new strand; also proofreads.</td></tr>
+                <tr><td>DNA polymerase I</td><td>Removes the RNA primer and replaces it with DNA; leaves a nick.</td></tr>
+                <tr><td>DNA ligase</td><td>Seals the nick by forming a phosphodiester bond.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <figure class="figure figure--compact">
+            <img src="assets/p2-enzymes-summary.png" width="640" height="640" alt="Summary diagram of the prokaryotic replication enzymes: primase, DNA polymerase III, DNA polymerase I and DNA ligase." loading="lazy">
+            <figcaption><strong>The sequence.</strong> Primase → DNA polymerase III → DNA polymerase I → DNA ligase. Source: supplied D1.1 slide deck.</figcaption>
+          </figure>
+          <div class="callout callout--tip">
+            <h3>Exam tip</h3>
+            <p>Do not confuse the two polymerases. <strong>Pol III</strong> extends the new DNA strand; <strong>Pol I</strong> removes the RNA primer and replaces it with DNA.</p>
+          </div>
+        </section>
+
+        <section class="module" id="d119" aria-labelledby="d119-title">
+          <div class="module-head">
+            <div class="module-code">2.9</div>
+            <div class="module-title">
+              <span class="eyebrow">D1.1.9 · HL only</span>
+              <h2 id="d119-title">DNA proofreading</h2>
+              <span class="badge badge--hl">HL only</span>
+            </div>
+          </div>
+          <div class="reading">
+            <p>DNA polymerase III usually adds the correct nucleotide, but occasionally it inserts one with a mismatched base. The mismatch at the growing <strong>3′ end</strong> is detected, and the enzyme’s <strong>3′ → 5′ exonuclease</strong> activity removes the incorrect nucleotide.</p>
+            <p>DNA polymerase III then moves back and adds the correctly paired nucleotide, and synthesis continues in the 5′ → 3′ direction. This is <strong>proofreading</strong>: it happens during replication, not after the whole chromosome has been copied.</p>
+            <p>Proofreading greatly reduces the mutation rate. The supplied slides give a textbook figure of about a <strong>100-fold</strong> improvement in copying fidelity. Additional mismatch repair systems can correct some errors that proofreading misses.</p>
+          </div>
+          <div class="figure-grid">
+            <figure class="figure">
+              <img src="assets/p2-proofreading.png" width="700" height="530" alt="Proofreading diagram showing DNA polymerase III detecting a mismatched base at the 3′ end, removing it, and replacing it with the correct nucleotide." loading="lazy">
+              <figcaption><strong>Detect, remove, replace.</strong> The mismatched 3′ nucleotide is excised, then the correct base is added. Source: supplied D1.1 slide deck.</figcaption>
+            </figure>
+            <figure class="figure">
+              <img src="assets/p2-proofreading-exo.png" width="576" height="576" alt="Diagram of DNA polymerase III switching from polymerisation to 3′ to 5′ exonuclease proofreading when a mismatch is detected." loading="lazy">
+              <figcaption><strong>The exonuclease site.</strong> A mismatch shifts the 3′ end into the editing site for removal. Source: supplied D1.1 slide deck.</figcaption>
+            </figure>
+          </div>
+          <div class="callout callout--guide">
+            <h3>Exam wording</h3>
+            <p>“DNA polymerase III removes the mismatched nucleotide at the 3′ end using 3′ → 5′ exonuclease activity, then adds the correctly paired nucleotide.” This is precise enough for a written answer.</p>
+          </div>
+          <div class="callout callout--warn">
+            <h3>Common mistake</h3>
+            <p>Proofreading is not a post-replication repair pathway. It occurs at the replication fork while DNA polymerase III is synthesising the new strand.</p>
+          </div>
+        </section>
+
+        <section class="module" id="study-guide" aria-labelledby="study-guide-title">
+          <div class="module-head">
+            <div class="module-code">SG</div>
+            <div class="module-title">
+              <span class="eyebrow">Study Guide pp. 47–50</span>
+              <h2 id="study-guide-title">Four pages, five ideas</h2>
+              <span class="badge badge--leaf">Summary</span>
+            </div>
+          </div>
+          <div class="reading">
+            <p>The study-guide pages behind this part cover sections 5–9 of D1.1. Use this checklist to make sure nothing is missing. The page numbers refer to the PDF; the printed book pages are 40–43.</p>
+            <ol>
+              <li><strong>PCR and gel electrophoresis generate DNA profiles</strong> (p. 47). PCR amplifies selected STRs; electrophoresis separates the products; the band pattern is compared.</li>
+              <li><strong>Replication runs 5′ → 3′</strong> (p. 47). DNA polymerase adds the 5′ phosphate of a free nucleotide to the deoxyribose at the growing 3′ end.</li>
+              <li><strong>Leading and lagging strands differ</strong> (p. 47). Leading is continuous with one primer; lagging is discontinuous with repeated primers and Okazaki fragments (about 200 nucleotides in eukaryotes).</li>
+              <li><strong>The enzyme functions</strong> (p. 48). Primase makes the RNA primer; Pol III extends; Pol I removes the RNA primer and replaces it; ligase seals the nick.</li>
+              <li><strong>DNA proofreading</strong> (p. 48). Pol III removes a mismatched 3′ nucleotide and replaces it with the correct one, reducing mutation.</li>
+            </ol>
+          </div>
+          <figure class="figure figure--wide">
+            <img src="assets/p2-concept.png" width="620" height="270" alt="Concept map connecting PCR, gel electrophoresis, DNA profiling, DNA replication and 5′ to 3′ directionality." loading="lazy">
+            <figcaption><strong>Connect the ideas.</strong> PCR harnesses in vitro replication; electrophoresis separates the products; the profile supports identification. Source: supplied D1.1 slide deck.</figcaption>
+          </figure>
+        </section>
+
+        <section class="quick-check" id="check" aria-labelledby="check-title">
+          <span class="eyebrow">Quick check · Part 2</span>
+          <h2 id="check-title">Can you explain it?</h2>
+          <p>Write your answer first, then open the model answer.</p>
+
+          <details class="check-item">
+            <summary>1. State the three PCR steps, their approximate temperatures and what happens at each step.</summary>
+            <div class="answer"><p><strong>Denature (~95 °C):</strong> hydrogen bonds break and the double helix separates. <strong>Anneal (~53–55 °C):</strong> primers bind to the flanking sequences. <strong>Extend (~72 °C):</strong> Taq polymerase adds nucleotides 5′ → 3′ from the primers.</p></div>
+          </details>
+
+          <details class="check-item">
+            <summary>2. Why does DNA move towards the anode in gel electrophoresis?</summary>
+            <div class="answer"><p>DNA has a net negative charge because of its <strong>phosphate groups</strong>. It is attracted to the <strong>positive electrode (anode)</strong>. Smaller fragments move farther through the agarose mesh.</p></div>
+          </details>
+
+          <details class="check-item">
+            <summary>3. Put the lagging-strand enzymes in order and state one job for each.</summary>
+            <div class="answer"><p><strong>DNA primase</strong> makes the RNA primer → <strong>DNA polymerase III</strong> extends the Okazaki fragment → <strong>DNA polymerase I</strong> removes the RNA primer and replaces it with DNA → <strong>DNA ligase</strong> seals the nick.</p></div>
+          </details>
+
+          <details class="check-item">
+            <summary>4. How does DNA polymerase III proofread a mismatch?</summary>
+            <div class="answer"><p>It detects the mismatched base at the growing <strong>3′ end</strong>, removes that nucleotide using <strong>3′ → 5′ exonuclease</strong> activity, then adds the correctly paired nucleotide and continues synthesis 5′ → 3′.</p></div>
+          </details>
+
+          <details class="check-item">
+            <summary>5. A child has a band that is absent from the mother’s profile. What must be true of the biological father’s profile?</summary>
+            <div class="answer"><p>The band must be present in the biological father’s profile. Every child band must be accounted for by the mother or the father.</p></div>
+          </details>
+        </section>
+
+        <section class="video-card" aria-labelledby="video-title">
+          <div class="video-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/a5jmdh9AnS4" title="PCR (Polymerase Chain Reaction), by Amoeba Sisters" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+          <div class="video-meta">
+            <h3 id="video-title">Watch: PCR in the laboratory</h3>
+            <p>Amoeba Sisters · 7:54 · <a href="https://www.youtube.com/watch?v=a5jmdh9AnS4" target="_blank" rel="noopener">Open on YouTube</a></p>
+            <p>Focus on the role of primers, Taq polymerase and the temperature cycle. For gel electrophoresis, the Amoeba Sisters also have a <a href="https://www.youtube.com/watch?v=ZDZUAleWX78" target="_blank" rel="noopener">separate gel video</a>.</p>
+          </div>
+        </section>
+
+        <div class="next-card">
+          <div>
+            <span class="eyebrow">Next · Review</span>
+            <h2>Check all nine points</h2>
+            <p>Return to the syllabus map and make sure every SL and HL point is ticked.</p>
+          </div>
+          <a class="btn btn-leaf" href="index.html#syllabus">Open the syllabus map <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="assets/helix-mark.png" alt="">
+            <span><strong>Helix Notes</strong><small>D1.1 · DNA replication</small></span>
+          </div>
+          <p>Part 2 · Applications &amp; mechanisms. Concise notes built around the supplied D1.1 diagrams and Study Guide pp. 47–50.</p>
+        </div>
+        <div>
+          <h3>Part 2 sections</h3>
+          <ul>
+            <li><a href="#d114">D1.1.4 · PCR &amp; gels</a></li>
+            <li><a href="#d115">D1.1.5 · DNA profiling</a></li>
+            <li><a href="#d118">D1.1.8 · Enzymes</a></li>
+            <li><a href="#d119">D1.1.9 · Proofreading</a></li>
+            <li><a href="#study-guide">Study-guide summary</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Continue</h3>
+          <ul>
+            <li><a href="part-1.html">Part 1 · Mechanism</a></li>
+            <li><a href="index.html#syllabus">Full syllabus map</a></li>
+            <li><a href="https://www.youtube.com/watch?v=a5jmdh9AnS4" target="_blank" rel="noopener">Amoeba Sisters · PCR</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>IB Biology D1.1 · First assessment 2025 · Not affiliated with the IB.</span>
+        <span>Diagrams adapted from the supplied D1.1 PowerPoint decks. Images remain the property of their original creators.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

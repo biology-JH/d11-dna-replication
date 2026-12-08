@@ -1,0 +1,10 @@
+{
+  "name": "d11-dna-replication",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A concise two-part IB Biology D1.1 DNA replication study site.",
+  "scripts": {
+    "build": "rm -rf dist && mkdir -p dist && cp index.html part-1.html part-2.html dist/ && cp -R assets src dist/ && cp robots.txt dist/",
+    "preview": "npm run build && python3 -m http.server 4173 -d dist"
+  }
+}
