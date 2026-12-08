@@ -2,6 +2,11 @@
 
 A concise, two-part IB Biology D1.1 study site. The design language is adapted from the supplied `biology-JH/A3.1biodiversity` template: forest/fern palette, Fraunces display type, large figure cards and a syllabus rail. The content and diagrams are specific to D1.1.
 
+## Live site
+
+- Production: https://d11-dna-replication.vercel.app
+- Repository: https://github.com/biology-JH/d11-dna-replication
+
 ## Pages
 
 | Page | Focus | Syllabus points |
@@ -63,11 +68,9 @@ The static output is written to `dist/`. There are no runtime dependencies.
 
 ## Deploy to Vercel
 
-1. Import the GitHub repository into Vercel.
-2. Framework preset: **Other**.
-3. Build command: `npm run build`.
-4. Output directory: `dist`.
-5. Deploy.
+The repository is already linked to the `d11-dna-replication` Vercel project, and every push to `main` triggers a production deployment.
+
+For a new project, import the GitHub repository, choose the **Other** framework preset, set the build command to `npm run build`, set the output directory to `dist`, and deploy.
 
 `vercel.json` already sets the build command, output directory, clean URLs and asset cache headers.
 
