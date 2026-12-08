@@ -45,3 +45,11 @@ All content diagrams were extracted from the two supplied PowerPoint decks:
 - D1.1DNA-Replication-Applications-&-Mechanisms.pptx
 
 No AI-generated diagrams. Transparent PNGs were composited on white for consistent display. The social preview image uses the supplied DNA-helix image plus the site title.
+
+## Web header images
+
+Part 1 header: “Dna double helix render on blue” by Braňo, Unsplash, https://unsplash.com/photos/dna-double-helix-render-on-blue-Mm1VIPqd0OA. Unsplash License. Resized to 2400 × 1350 px.
+
+Part 2 header: “Agarose gel electrophoresis in UV light” by YTEDG72.k, Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Agarose_gel_electrophoresis_in_UV_light.jpg. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Resized to 2000 × 2667 px and displayed with a responsive crop.
+
+The complete attribution and modification notes are in `HEADER_CREDITS.md`.

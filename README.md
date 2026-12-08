@@ -15,6 +15,8 @@ A concise, two-part IB Biology D1.1 study site. The design language is adapted f
 | `part-1.html` | The copying mechanism | D1.1.1–D1.1.3 (SL + HL); D1.1.6–D1.1.7 (HL only) |
 | `part-2.html` | PCR, gels, DNA profiling, HL enzymes and proofreading | D1.1.4–D1.1.5 (SL + HL); D1.1.8–D1.1.9 (HL only) |
 
+Both part pages follow the same lesson arc: a short starter, What/Why/How learning objectives, a bilingual English–Chinese keyword table, the syllabus notes, a quick check and video, then a closing plenary with exit-ticket questions and model answers.
+
 ## Syllabus split
 
 The official IB Biology Guide (first assessment 2025) states:
@@ -43,6 +45,8 @@ All content diagrams are extracted from the two supplied PowerPoint decks:
 - `D1.1DNA-Replication-Applications-&-Mechanisms.pptx` (Part 2)
 
 They were composited onto white backgrounds for consistent display. No AI-generated diagrams are used. The social preview image combines the supplied DNA-helix image with the site title. The images remain the property of their original creators.
+
+The two page headers use credited photographs from the web. Part 1 uses “Dna double helix render on blue” by Braňo on Unsplash (Unsplash License). Part 2 uses “Agarose gel electrophoresis in UV light” by YTEDG72.k on Wikimedia Commons (CC BY 4.0). Both files were resized and compressed for the web; full attribution and modification notes are in `HEADER_CREDITS.md`.
 
 ## Videos
 
