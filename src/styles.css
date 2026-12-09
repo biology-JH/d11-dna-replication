@@ -1414,6 +1414,26 @@ sup { font-size: .7em; line-height: 0; }
   line-height: 1.1;
 }
 .quick-check > p { margin: 0 0 18px; color: var(--muted); }
+.quick-check-credit {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 18px;
+}
+.quick-check-credit img {
+  display: block;
+  flex: none;
+  width: 50pt;
+  height: 50pt;
+  object-fit: contain;
+}
+.quick-check-credit p {
+  margin: 0;
+  color: var(--forest);
+  font-size: 24pt;
+  font-weight: 700;
+  line-height: 1.2;
+}
 .check-item {
   margin-bottom: 10px;
   background: var(--card);
@@ -1626,6 +1646,7 @@ html[data-theme="dark"] .step-card { background: #162821; }
 html[data-theme="dark"] .enzyme-card { background: #162821; }
 html[data-theme="dark"] .check-item summary { color: #d8edce; }
 html[data-theme="dark"] .check-item[open] summary { background: #1b3027; }
+html[data-theme="dark"] .quick-check-credit p { color: #d8edce; }
 html[data-theme="dark"] .site-footer { background: #07130f; }
 html[data-theme="dark"] .theme-toggle { background: #162821; color: #d8edce; }
 html[data-theme="dark"] .nav-toggle { background: #162821; color: #d8edce; }

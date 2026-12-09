@@ -46,6 +46,8 @@ All content diagrams were extracted from the two supplied PowerPoint decks:
 
 No AI-generated diagrams. Transparent PNGs were composited on white for consistent display. The social preview image uses the supplied DNA-helix image plus the site title.
 
+The supplied animated giraffe GIF is preserved as a 52-frame GIF and credited on both part pages as created by Ms. Joyce Ho.
+
 ## Web header images
 
 Part 1 header: “Dna double helix render on blue” by Braňo, Unsplash, https://unsplash.com/photos/dna-double-helix-render-on-blue-Mm1VIPqd0OA. Unsplash License. Resized to 2400 × 1350 px.

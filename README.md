@@ -84,3 +84,5 @@ For a new project, import the GitHub repository, choose the **Other** framework 
 - The syllabus checkboxes save progress in `localStorage`.
 - The site is not affiliated with the IB.
 - The IB Biology Guide 2025 is linked from the footer for syllabus reference.
+
+The supplied animated giraffe GIF is kept as a GIF and credited to Ms. Joyce Ho immediately after the Quick Check on both part pages.
